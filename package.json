@@ -1,0 +1,20 @@
+{
+  "name": "hw-graph",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0"
+  }
+}
